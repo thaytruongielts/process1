@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Viết IELTS Writing Task 1: Process</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            font-size: 1rem;
+            resize: vertical;
+            transition: all 0.2s ease;
+        }
+        .interactive-section textarea:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+        }
+        .correct-answer-box {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            font-weight: 600;
+            line-height: 1.5;
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .submit-button {
+            background-color: #2563eb;
+            color: white;
+        }
+        .lesson-nav-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Luyện Viết IELTS Writing Task 1: Process</h1>
+        <p class="text-center text-gray-600 mb-8">Dưới đây là 25 câu hỏi luyện tập. Hãy quan sát quy trình giả định và viết câu trả lời của bạn vào ô trống. Sau khi hoàn thành, nhấn "Nộp bài" để xem đáp án gợi ý.</p>
+
+        <div id="lesson-slides">
+            
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Giới thiệu</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Mở bài cho một bài Process: "The diagram illustrates the process of making cement."</p>
+                    <textarea id="q0-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="0">Nộp bài</button>
+                    <div id="q0-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The diagram illustrates the process of making cement, from the raw materials to the final product.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 2: Bước đầu tiên</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu miêu tả bước đầu tiên: "Quá trình bắt đầu với việc khai thác đá vôi và đất sét."</p>
+                    <textarea id="q1-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="1">Nộp bài</button>
+                    <div id="q1-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The process begins with the extraction of limestone and clay.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 3: Bước thứ hai</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu miêu tả: "Sau đó, những nguyên liệu thô này được trộn và nghiền thành bột mịn."</p>
+                    <textarea id="q2-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="2">Nộp bài</button>
+                    <div id="q2-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Next, these raw materials are mixed and crushed into a fine powder.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 4: Vận chuyển</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Hỗn hợp này sau đó được chuyển đến một lò nung."</p>
+                    <textarea id="q3-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="3">Nộp bài</button>
+                    <div id="q3-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>This mixture is then transported to a kiln.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 5: Nhiệt độ</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Trong lò nung, hỗn hợp được đốt nóng ở nhiệt độ rất cao."</p>
+                    <textarea id="q4-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="4">Nộp bài</button>
+                    <div id="q4-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Inside the kiln, the mixture is heated at a very high temperature.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 6: Kết quả nung</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Kết quả của quá trình này là các viên clinker."</p>
+                    <textarea id="q5-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="5">Nộp bài</button>
+                    <div id="q5-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The result of this process is known as clinker.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 7: Thêm chất</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau đó, một lượng nhỏ thạch cao được thêm vào clinker."</p>
+                    <textarea id="q6-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="6">Nộp bài</button>
+                    <div id="q6-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Following this, a small amount of gypsum is added to the clinker.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 8: Nghiền</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Hỗn hợp này sau đó được nghiền lại thành một loại bột rất mịn."</p>
+                    <textarea id="q7-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="7">Nộp bài</button>
+                    <div id="q7-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>This mixture is then ground again to produce a very fine powder.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 9: Kết quả cuối</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sản phẩm cuối cùng là xi măng, sẵn sàng để đóng gói."</p>
+                    <textarea id="q8-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="8">Nộp bài</button>
+                    <div id="q8-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The final product is cement, which is ready for packaging.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 10: Quy trình sản xuất nước cam</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu mở bài: "Quy trình minh họa cách sản xuất nước cam đóng hộp."</p>
+                    <textarea id="q9-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="9">Nộp bài</button>
+                    <div id="q9-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The diagram shows the process of how orange juice is produced and packaged.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 11: Bước 1</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Đầu tiên, những quả cam chín được thu hoạch từ vườn."</p>
+                    <textarea id="q10-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="10">Nộp bài</button>
+                    <div id="q10-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>First, ripe oranges are harvested from the fields.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 12: Bước 2</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau khi thu hoạch, chúng được rửa sạch và phân loại."</p>
+                    <textarea id="q11-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="11">Nộp bài</button>
+                    <div id="q11-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>After being harvested, they are washed and sorted.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 13: Bước 3</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Tiếp theo, những quả cam sạch được ép để lấy nước."</p>
+                    <textarea id="q12-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="12">Nộp bài</button>
+                    <div id="q12-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Next, the clean oranges are squeezed to extract the juice.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 14: Bước 4</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Nước ép sau đó được lọc để loại bỏ cặn."</p>
+                    <textarea id="q13-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="13">Nộp bài</button>
+                    <div id="q13-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The juice is then filtered to remove any pulp.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 15: Bước 5</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau đó, nước cam được tiệt trùng ở nhiệt độ cao."</p>
+                    <textarea id="q14-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="14">Nộp bài</button>
+                    <div id="q14-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Following this, the orange juice is pasteurised at a high temperature.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 16: Bước 6</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Cuối cùng, nước cam được đóng gói vào các hộp carton."</p>
+                    <textarea id="q15-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="15">Nộp bài</button>
+                    <div id="q15-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Finally, the orange juice is packed into cartons.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 17: Mở bài (2)</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu mở bài cho một bài Process: "The diagram illustrates the production of coffee."</p>
+                    <textarea id="q16-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="16">Nộp bài</button>
+                    <div id="q16-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The diagram illustrates the process of how coffee is produced, from raw beans to the final product.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 18: Bước 1</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Quy trình bắt đầu với việc thu hoạch cà phê chín."</p>
+                    <textarea id="q17-answer" placeholder="Hãy viết câu trả lời của bạn bằng tiếng Anh..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="17">Nộp bài</button>
+                    <div id="q17-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The process starts with the harvesting of ripe coffee beans.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 19: Bước 2</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau đó, hạt cà phê được phơi khô dưới ánh nắng."</p>
+                    <textarea id="q18-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="18">Nộp bài</button>
+                    <div id="q18-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Next, the coffee beans are dried in the sun.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 20: Bước 3</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Hạt cà phê khô được rang ở nhiệt độ cao."</p>
+                    <textarea id="q19-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="19">Nộp bài</button>
+                    <div id="q19-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The dried coffee beans are then roasted at a high temperature.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-20" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 21: Bước 4</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau khi rang, chúng được nghiền thành bột mịn."</p>
+                    <textarea id="q20-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="20">Nộp bài</button>
+                    <div id="q20-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Following this, they are ground into a fine powder.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-21" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 22: Bước 5</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Bột cà phê sau đó được pha với nước nóng."</p>
+                    <textarea id="q21-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="21">Nộp bài</button>
+                    <div id="q21-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>The coffee powder is then brewed with hot water.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-22" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 23: Bước 6</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sản phẩm cuối cùng được đổ ra cốc và sẵn sàng để uống."</p>
+                    <textarea id="q22-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="22">Nộp bài</button>
+                    <div id="q22-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Finally, the finished coffee is poured into a cup and is ready to be consumed.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-23" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 24: Tổng quan</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu Overview cho một quy trình: "Quy trình có 7 bước chính, bắt đầu từ A và kết thúc ở B."</p>
+                    <textarea id="q23-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="23">Nộp bài</button>
+                    <div id="q23-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>Overall, the process consists of seven main stages, beginning with A and culminating in B.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-24" class="lesson-slide hidden">
+                <h2 class="slide-title">Slide 25: Đóng gói</h2>
+                <div class="interactive-section">
+                    <p class="font-bold text-lg mb-4">Viết câu: "Sau khi sản phẩm được hoàn thành, nó được đóng gói vào các hộp để phân phối."</p>
+                    <textarea id="q24-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="24">Nộp bài</button>
+                    <div id="q24-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu:</p>
+                        <p>After the product is finished, it is packed into boxes for distribution.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành 25 bài luyện tập Writing Task 1 Process.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Câu trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 26</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Câu tiếp theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length;
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides - 1) {
+                nextButton.classList.remove('hidden');
+                nextButton.disabled = false;
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides - 1}`;
+            } else {
+                nextButton.classList.add('hidden');
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides - 1) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('textarea').forEach(textarea => {
+                textarea.value = '';
+                textarea.disabled = false;
+            });
+            document.querySelectorAll('.submit-button').forEach(button => {
+                button.disabled = false;
+            });
+            document.querySelectorAll('.correct-answer-box').forEach(answerBox => {
+                answerBox.style.display = 'none';
+            });
+        });
+
+        document.querySelectorAll('.submit-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const answerBox = document.getElementById(`q${quizId}-correct-answer`);
+                answerBox.style.display = 'block';
+                e.target.disabled = true;
+                document.getElementById(`q${quizId}-answer`).disabled = true;
+            });
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
